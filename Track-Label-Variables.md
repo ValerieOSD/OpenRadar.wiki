@@ -1,5 +1,9 @@
 VARIABLE - DESCRIPTION
 
+All variables need to be inbetween these brackets: {CallSign}<br>
+Input: " {FuelWeight}lbs | {Health}hp "<br>
+Output: " 19200.4lbs | 100hp "<br>
+
 AOA - Angle of Attack<br>
 AOS - Angle of Slip<br>
 Altitude - Altitude<br>
@@ -39,8 +43,8 @@ Yaw - Yaw Angle<br>
 altitude_1000ft - Altitude (1000 ft increments)<br>
 altitude_100ft - Altitude (100 ft increments)<br>
 altitude_ft - Altitude (Feet)<br>
-bullseye[0] - Bullseye Range # EXAMPLE "BULLS {bullseye[0]:.0f} {bullseye[1]:0f}"   -   "BULLS 030 192"<br>
-bullseye[1] - Bullseye Bearing # EXAMPLE "BULLS {bullseye[0]:.0f} {bullseye[1]:0f}"   -   "BULLS 030 192"<br>
+bullseye[0] - Bullseye Range
+bullseye[1] - Bullseye Bearing
 color_rgba - Color (RGBA Format)<br>
 display_name - Display Name<br>
 icon - Icon<br>
@@ -55,3 +59,15 @@ side_override_color - Side Override Color<br>
 speed_kt - Speed (Knots)<br>
 timestamp - Timestamp<br>
 visible - Visibility Status<br>
+
+
+<img width="610" height="496" alt="Labels" src="https://github.com/user-attachments/assets/5fc7d2c8-5b05-423d-a10e-1f8a2784d77e" />
+
+There are also modifiers you can add at the end of each variable, for example to decrease the amount of trailing zeros.<br>
+{speed_kt} = 583.152<br>
+{speed_kt:.0f} = 583<br>
+Limits the output to a whole number<br>
+
+{altitude_ft} = 49212.6<br>
+{(altitude_ft//100)*100:.0f} = 49200<br>
+Rounds the output to nearest 100th, and limits output to whole number<br>
